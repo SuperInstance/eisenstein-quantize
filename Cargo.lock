@@ -21,6 +21,7 @@ dependencies = [
  "num-rational",
  "num-traits",
  "rand",
+ "ternary-types",
 ]
 
 [[package]]
@@ -146,6 +147,11 @@ dependencies = [
  "quote",
  "unicode-ident",
 ]
+
+[[package]]
+name = "ternary-types"
+version = "0.3.2"
+source = "git+https://github.com/SuperInstance/ternary-types.git#c0378803bd10d8899e363a8e8d263efcdaf27982"
 
 [[package]]
 name = "unicode-ident"

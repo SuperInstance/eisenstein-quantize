@@ -21,6 +21,6 @@
 //! - x = (a + b/2) * spacing
 //! - y = (b * √3/2) * spacing
 
-pub mod lattice;
-pub mod integer;
 pub mod error;
+pub mod integer;
+pub mod lattice;
