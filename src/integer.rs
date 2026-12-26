@@ -3,9 +3,10 @@
 //! An Eisenstein integer is `a + bω` where `ω = (-1 + √-3)/2`.
 //! These form a Euclidean domain, so they support division with remainder.
 
-use std::ops::{Add, Sub, Mul, Neg};
-/// ω = (-1 + √-3)/2 = e^(2πi/3), the primitive cube root of unity.
-/// The key property: ω² + ω + 1 = 0, so ω² = -1 - ω.
+use std::ops::{Add, Mul, Neg, Sub};
+
+// ω = (-1 + √-3)/2 = e^(2πi/3), the primitive cube root of unity.
+// The key property: ω² + ω + 1 = 0, so ω² = -1 - ω.
 
 /// An Eisenstein integer: a + b*ω, where ω = (-1 + √-3)/2.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]

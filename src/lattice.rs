@@ -1,7 +1,5 @@
 //! Hexagonal lattice quantization — nearest-neighbor on the A₂ grid.
 
-
-
 /// The square root of 3 as a const f64.
 const SQRT3: f64 = 1.732_050_807_568_877_2;
 
@@ -109,10 +107,7 @@ pub fn quantize_batch(vectors: &[(f64, f64)], spacing: f64) -> Vec<HexPoint> {
 /// Run the full quantization comparison between hexagonal and rectangular lattices.
 ///
 /// Returns (hex_mse, rect_mse, hex_advantage_pct).
-pub fn compare_quantization(
-    vectors: &[(f64, f64)],
-    spacing: f64,
-) -> (f64, f64, f64) {
+pub fn compare_quantization(vectors: &[(f64, f64)], spacing: f64) -> (f64, f64, f64) {
     // Rectangular quantization
     let rect_error: f64 = vectors
         .iter()
