@@ -1,9 +1,12 @@
 [package]
 name = "eisenstein-quantize"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2021"
 description = "Hexagonal (A₂/Eisenstein) lattice quantization — the natural grid for balanced ternary"
 license = "MIT"
+repository = "https://github.com/SuperInstance/eisenstein-quantize"
+homepage = "https://github.com/SuperInstance/eisenstein-quantize"
+documentation = "https://docs.rs/eisenstein-quantize"
 keywords = ["eisenstein", "quantization", "hexagonal", "ternary", "lattice"]
 categories = ["mathematics", "science"]
 
