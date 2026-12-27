@@ -1,12 +1,14 @@
 [package]
 name = "eisenstein-quantize"
 version = "0.1.0"
-edition = "2021"
-description = "Hexagonal (A₂/Eisenstein) lattice quantization — the natural grid for balanced ternary"
+description = "Quantization of exact Eisenstein (hexagonal lattice) arithmetic to fixed precision"
 license = "MIT"
-keywords = ["eisenstein", "quantization", "hexagonal", "ternary", "lattice"]
-categories = ["mathematics", "science"]
-
+repository = "https://github.com/SuperInstance/eisenstein-quantize"
+documentation = "https://docs.rs/eisenstein-quantize"
+readme = "README.md"
+keywords = ["eisenstein", "hexagonal", "quantization", "fixed-point", "lattice"]
+categories = ["science", "mathematics"]
+edition = "2021"
 [dependencies]
 ternary-types = { version = "0.3", git = "https://github.com/SuperInstance/ternary-types.git", features = ["std"] }
 num-rational = "0.4"
